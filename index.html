@@ -7,13 +7,13 @@
 
 <!-- ===== SEO ===== -->
 <title>Expert-comptable restaurant à Bordeaux & en France | ComptaChef</title>
-<meta name="description" content="Expert-comptable 100 % restauration à Bordeaux et partout en France : comptabilité, paie CHR et pilotage de marge pour les restaurants dès 600 k€ de CA.">
+<meta name="description" content="Expert-comptable 100 % restauration à Bordeaux et partout en France : comptabilité, paie CHR et pilotage de marge pour récupérer des points de marge dans vos chiffres.">
 <link rel="icon" type="image/png" href="/favicon.png">
 <link rel="canonical" href="https://www.comptachef.com/">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="fr_FR">
 <meta property="og:title" content="ComptaChef — Expert-comptable restaurant, Bordeaux & toute la France">
-<meta property="og:description" content="Nous aidons les restaurateurs qui réalisent plus de 600 k€ de CA par an à récupérer des points de marge grâce à un pilotage connecté à leurs outils.">
+<meta property="og:description" content="Nous aidons les restaurateurs à récupérer des points de marge grâce à un pilotage connecté à leurs outils.">
 <meta property="og:url" content="https://www.comptachef.com/">
 <meta property="og:image" content="https://www.comptachef.com/og-image.png">
 <meta property="og:image:width" content="1200">
@@ -75,7 +75,12 @@
 }
 *{margin:0;padding:0;box-sizing:border-box}
 html{scroll-behavior:smooth}
-@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.dash,.barres i,.pill .dot{animation:none!important}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.dash,.barres i,.note-google{display:flex;align-items:center;gap:10px;margin-top:16px;color:var(--navy);text-decoration:none;font-size:1.02rem;width:fit-content}
+.note-google .etoiles{color:#F5B301;font-size:1.25rem;letter-spacing:2px;line-height:1;margin-right:4px}
+.note-google strong{font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:1.1rem}
+.note-google .src{color:var(--gris);font-size:.92rem;text-decoration:underline;text-underline-offset:3px}
+.note-google:hover .src{color:var(--navy)}
+.pill .dot{animation:none!important}}
 body{font-family:'Outfit',sans-serif;background:var(--fond-clair);color:var(--navy);line-height:1.65;font-size:17px;overflow-x:hidden}
 a{color:inherit;text-decoration:none}
 ::selection{background:var(--rouge);color:#fff}
@@ -495,6 +500,7 @@ footer li{padding:4px 0}
   h1{font-size:2.05rem;line-height:1.12}
   .hero-sombre .accroche{font-size:1.04rem;margin-top:20px}
   .pill{font-size:.84rem;padding:10px 14px;gap:8px}
+  .note-google{margin-top:12px;font-size:.95rem;flex-wrap:wrap;gap:8px}
   .hero-actions{margin-top:24px}
   .hero-actions .btn,.hero-actions > a{width:100%}
   .hero-meta{gap:12px 18px;margin-top:24px}
@@ -581,8 +587,9 @@ try{var _cc=JSON.parse(localStorage.getItem('cc-consent-v1'));if(_cc&&_cc.status
   <div class="wrap hero-grid">
     <div>
       <span class="pill"><span class="dot"></span>Expert-comptable spécialisé restauration · Inscrit à l'Ordre · Bordeaux & toute la France</span>
-      <h1 style="margin-top:26px">Expert-comptable restaurant : <span style="font-weight:400">récupérez des points de marge <em>sans travailler une heure de plus</em></span></h1>
-      <p class="accroche">Nous aidons les restaurateurs qui réalisent <strong>plus de 600 k€ de CA par an</strong> à récupérer des points de marge grâce à un pilotage spécifique, connecté à leurs outils. <strong>2 points de marge sur 1 M€ de CA, c'est 20 000 € par an</strong> — voilà ce que nous venons chercher dans vos chiffres.</p>
+      <a class="note-google" href="https://www.google.com/maps/search/?api=1&query=ComptaChef+Expert-comptable+Bordeaux" rel="noopener" target="_blank" aria-label="Note 5,0 sur 5 sur Google, voir les avis"><span class="etoiles" aria-hidden="true">★★★★★</span><strong>5,0</strong><span class="src">sur Google · voir les avis ↗</span></a>
+      <h1 style="margin-top:22px">Expert-comptable restaurant : <span style="font-weight:400">récupérez des points de marge <em>sans travailler une heure de plus</em></span></h1>
+      <p class="accroche">Nous aidons les restaurateurs à <strong>récupérer des points de marge</strong> grâce à un pilotage spécifique, connecté à leurs outils. <strong>2 points de marge sur 1 M€ de CA, c'est 20 000 € par an</strong> — voilà ce que nous venons chercher dans vos chiffres.</p>
       <div class="hero-actions">
         <div>
           <a class="btn btn-rouge" href="#formulaire">Chiffrer ce que je laisse dormir</a>
@@ -594,7 +601,6 @@ try{var _cc=JSON.parse(localStorage.getItem('cc-consent-v1'));if(_cc&&_cc.status
         <span><span class="vcheck">✓</span> 100 % restauration</span>
         <span><span class="vcheck">✓</span> 45 min de votre temps par mois</span>
         <span><span class="vcheck">✓</span> Données de caisse automatisées</span>
-        <span><span class="vcheck">★</span> <a href="https://www.google.com/maps/search/?api=1&query=ComptaChef+Expert-comptable+Bordeaux" rel="noopener" target="_blank" style="text-decoration:underline;text-underline-offset:3px">5,0 sur Google</a></span>
       </div>
     </div>
 
