@@ -75,12 +75,7 @@
 }
 *{margin:0;padding:0;box-sizing:border-box}
 html{scroll-behavior:smooth}
-@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.dash,.barres i,.note-google{display:flex;align-items:center;gap:10px;margin-top:16px;color:var(--navy);text-decoration:none;font-size:1.02rem;width:fit-content}
-.note-google .etoiles{color:#F5B301;font-size:1.25rem;letter-spacing:2px;line-height:1;margin-right:4px}
-.note-google strong{font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:1.1rem}
-.note-google .src{color:var(--gris);font-size:.92rem;text-decoration:underline;text-underline-offset:3px}
-.note-google:hover .src{color:var(--navy)}
-.pill .dot{animation:none!important}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.dash,.barres i,.pill .dot{animation:none!important}}
 body{font-family:'Outfit',sans-serif;background:var(--fond-clair);color:var(--navy);line-height:1.65;font-size:17px;overflow-x:hidden}
 a{color:inherit;text-decoration:none}
 ::selection{background:var(--rouge);color:#fff}
@@ -160,6 +155,7 @@ nav.retreci .nav-inner{padding:10px 24px}
 .hero-sombre .accroche{font-size:1.18rem;color:var(--gris);margin:26px 0 10px;max-width:33rem}
 .hero-sombre .accroche strong{color:var(--navy)}
 .hero-actions{display:flex;gap:14px;flex-wrap:wrap;margin-top:34px;align-items:flex-start}
+.hero-meta.note-google{margin-top:14px}
 .hero-meta{display:flex;align-items:center;gap:22px;margin-top:34px;flex-wrap:wrap;color:var(--gris);font-size:.9rem}
 .hero-meta span{display:inline-flex;align-items:center;gap:8px}
 .hero-meta .vcheck{color:var(--vert)}
@@ -500,7 +496,7 @@ footer li{padding:4px 0}
   h1{font-size:2.05rem;line-height:1.12}
   .hero-sombre .accroche{font-size:1.04rem;margin-top:20px}
   .pill{font-size:.84rem;padding:10px 14px;gap:8px}
-  .note-google{margin-top:12px;font-size:.95rem;flex-wrap:wrap;gap:8px}
+  .note-google{margin-top:10px}
   .hero-actions{margin-top:24px}
   .hero-actions .btn,.hero-actions > a{width:100%}
   .hero-meta{gap:12px 18px;margin-top:24px}
@@ -587,7 +583,7 @@ try{var _cc=JSON.parse(localStorage.getItem('cc-consent-v1'));if(_cc&&_cc.status
   <div class="wrap hero-grid">
     <div>
       <span class="pill"><span class="dot"></span>Expert-comptable spécialisé restauration · Inscrit à l'Ordre · Bordeaux & toute la France</span>
-      <a class="note-google" href="https://www.google.com/maps/search/?api=1&query=ComptaChef+Expert-comptable+Bordeaux" rel="noopener" target="_blank" aria-label="Note 5,0 sur 5 sur Google, voir les avis"><span class="etoiles" aria-hidden="true">★★★★★</span><strong>5,0</strong><span class="src">sur Google · voir les avis ↗</span></a>
+      <div class="hero-meta note-google"><span><span class="vcheck">★</span> <a href="https://www.google.com/maps/search/?api=1&query=ComptaChef+Expert-comptable+Bordeaux" rel="noopener" target="_blank" style="text-decoration:underline;text-underline-offset:3px">5,0 sur Google</a></span></div>
       <h1 style="margin-top:22px">Expert-comptable restaurant : <span style="font-weight:400">récupérez des points de marge <em>sans travailler une heure de plus</em></span></h1>
       <p class="accroche">Nous aidons les restaurateurs à <strong>récupérer des points de marge</strong> grâce à un pilotage spécifique, connecté à leurs outils. <strong>2 points de marge sur 1 M€ de CA, c'est 20 000 € par an</strong> — voilà ce que nous venons chercher dans vos chiffres.</p>
       <div class="hero-actions">
